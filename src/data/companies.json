@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "name": "ManuCorp",
+    "location": "Columbus, OH",
+    "industry": "E-commerce",
+    "employeeCount": 13840,
+    "revenue": "$361B"
+  },
+  {
+    "id": 2,
+    "name": "HealthEnergy",
+    "location": "Jacksonville, FL",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 10239,
+    "revenue": "$63B"
+  },
+  {
+    "id": 3,
+    "name": "TechWave",
+    "location": "Fort Worth, TX",
+    "industry": "Real Estate",
+    "employeeCount": 19070,
+    "revenue": "$4887M"
+  },
+  {
+    "id": 4,
+    "name": "InsurEnergy",
+    "location": "Portland, OR",
+    "industry": "Technology",
+    "employeeCount": 19675,
+    "revenue": "$3416B"
+  },
+  {
+    "id": 5,
+    "name": "EcomCorp",
+    "location": "San Diego, CA",
+    "industry": "Food and Beverage",
+    "employeeCount": 221,
+    "revenue": "$4737B"
+  },
+  {
+    "id": 6,
+    "name": "EduTech",
+    "location": "San Antonio, TX",
+    "industry": "Telecommunications",
+    "employeeCount": 12732,
+    "revenue": "$4485M"
+  },
+  {
+    "id": 7,
+    "name": "GreenCorp",
+    "location": "Miami, FL",
+    "industry": "Legal Services",
+    "employeeCount": 2651,
+    "revenue": "$1620M"
+  },
+  {
+    "id": 8,
+    "name": "PharmaGiant",
+    "location": "San Diego, CA",
+    "industry": "Hospitality",
+    "employeeCount": 6343,
+    "revenue": "$4301B"
+  },
+  {
+    "id": 9,
+    "name": "HealthLearn",
+    "location": "Detroit, MI",
+    "industry": "Biotechnology",
+    "employeeCount": 330,
+    "revenue": "$4885M"
+  },
+  {
+    "id": 10,
+    "name": "LegalGiant",
+    "location": "Miami, FL",
+    "industry": "Biotechnology",
+    "employeeCount": 13781,
+    "revenue": "$3147M"
+  },
+  {
+    "id": 11,
+    "name": "TechInnovations",
+    "location": "San Francisco, CA",
+    "industry": "Retail",
+    "employeeCount": 8309,
+    "revenue": "$2561B"
+  },
+  {
+    "id": 12,
+    "name": "RealWave",
+    "location": "San Antonio, TX",
+    "industry": "Entertainment",
+    "employeeCount": 17174,
+    "revenue": "$4163B"
+  },
+  {
+    "id": 13,
+    "name": "MediaTech",
+    "location": "Jacksonville, FL",
+    "industry": "Media",
+    "employeeCount": 15987,
+    "revenue": "$4499B"
+  },
+  {
+    "id": 14,
+    "name": "MediaGiant",
+    "location": "Dallas, TX",
+    "industry": "Marketing",
+    "employeeCount": 7191,
+    "revenue": "$253M"
+  },
+  {
+    "id": 15,
+    "name": "HospCorp",
+    "location": "Columbus, OH",
+    "industry": "Biotechnology",
+    "employeeCount": 7425,
+    "revenue": "$2639M"
+  },
+  {
+    "id": 16,
+    "name": "AutoInc.",
+    "location": "Charlotte, NC",
+    "industry": "Biotechnology",
+    "employeeCount": 9161,
+    "revenue": "$1541M"
+  },
+  {
+    "id": 17,
+    "name": "PharmaTech",
+    "location": "San Antonio, TX",
+    "industry": "Automotive",
+    "employeeCount": 17894,
+    "revenue": "$4826B"
+  },
+  {
+    "id": 18,
+    "name": "EduLearn",
+    "location": "Phoenix, AZ",
+    "industry": "Insurance",
+    "employeeCount": 1968,
+    "revenue": "$1001M"
+  },
+  {
+    "id": 19,
+    "name": "EcomInnovations",
+    "location": "San Jose, CA",
+    "industry": "Education",
+    "employeeCount": 12150,
+    "revenue": "$4156B"
+  },
+  {
+    "id": 20,
+    "name": "SoftHub",
+    "location": "San Diego, CA",
+    "industry": "Consulting",
+    "employeeCount": 17101,
+    "revenue": "$2165B"
+  },
+  {
+    "id": 21,
+    "name": "PharmaLearn",
+    "location": "Houston, TX",
+    "industry": "Hospitality",
+    "employeeCount": 15563,
+    "revenue": "$2625B"
+  },
+  {
+    "id": 22,
+    "name": "LegalEnergy",
+    "location": "Columbus, OH",
+    "industry": "Legal Services",
+    "employeeCount": 17797,
+    "revenue": "$4061M"
+  },
+  {
+    "id": 23,
+    "name": "TeleGiant",
+    "location": "Charlotte, NC",
+    "industry": "Telecommunications",
+    "employeeCount": 5869,
+    "revenue": "$4256M"
+  },
+  {
+    "id": 24,
+    "name": "FinanceHub",
+    "location": "Phoenix, AZ",
+    "industry": "Biotechnology",
+    "employeeCount": 5519,
+    "revenue": "$4651M"
+  },
+  {
+    "id": 25,
+    "name": "FoodEnergy",
+    "location": "San Antonio, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 14108,
+    "revenue": "$1111M"
+  },
+  {
+    "id": 26,
+    "name": "EduTech",
+    "location": "San Jose, CA",
+    "industry": "Education",
+    "employeeCount": 18453,
+    "revenue": "$774M"
+  },
+  {
+    "id": 27,
+    "name": "EnterHub",
+    "location": "San Antonio, TX",
+    "industry": "Construction",
+    "employeeCount": 18886,
+    "revenue": "$3763M"
+  },
+  {
+    "id": 28,
+    "name": "EcomWave",
+    "location": "San Jose, CA",
+    "industry": "Consulting",
+    "employeeCount": 9477,
+    "revenue": "$2279B"
+  },
+  {
+    "id": 29,
+    "name": "BioLLC",
+    "location": "Dallas, TX",
+    "industry": "Insurance",
+    "employeeCount": 10214,
+    "revenue": "$2200M"
+  },
+  {
+    "id": 30,
+    "name": "BioInc.",
+    "location": "Columbus, OH",
+    "industry": "Consulting",
+    "employeeCount": 1663,
+    "revenue": "$1146B"
+  },
+  {
+    "id": 31,
+    "name": "InsurGiant",
+    "location": "Detroit, MI",
+    "industry": "Software",
+    "employeeCount": 15919,
+    "revenue": "$331M"
+  },
+  {
+    "id": 32,
+    "name": "LogiCorp",
+    "location": "Miami, FL",
+    "industry": "E-commerce",
+    "employeeCount": 14591,
+    "revenue": "$4134M"
+  },
+  {
+    "id": 33,
+    "name": "PharmaCorp",
+    "location": "San Diego, CA",
+    "industry": "Food and Beverage",
+    "employeeCount": 12135,
+    "revenue": "$3135B"
+  },
+  {
+    "id": 34,
+    "name": "MarkInnovations",
+    "location": "Austin, TX",
+    "industry": "Aerospace",
+    "employeeCount": 11939,
+    "revenue": "$2174B"
+  },
+  {
+    "id": 35,
+    "name": "AeroInc.",
+    "location": "San Jose, CA",
+    "industry": "Biotechnology",
+    "employeeCount": 16683,
+    "revenue": "$3521B"
+  },
+  {
+    "id": 36,
+    "name": "AutoInnovations",
+    "location": "San Jose, CA",
+    "industry": "Insurance",
+    "employeeCount": 9626,
+    "revenue": "$129M"
+  },
+  {
+    "id": 37,
+    "name": "RetailWave",
+    "location": "San Diego, CA",
+    "industry": "Retail",
+    "employeeCount": 10237,
+    "revenue": "$4859B"
+  },
+  {
+    "id": 38,
+    "name": "RetailWave",
+    "location": "Miami, FL",
+    "industry": "Education",
+    "employeeCount": 16675,
+    "revenue": "$4214M"
+  },
+  {
+    "id": 39,
+    "name": "LogiWave",
+    "location": "San Antonio, TX",
+    "industry": "E-commerce",
+    "employeeCount": 17306,
+    "revenue": "$4105B"
+  },
+  {
+    "id": 40,
+    "name": "EduTech",
+    "location": "San Antonio, TX",
+    "industry": "Entertainment",
+    "employeeCount": 7791,
+    "revenue": "$1310B"
+  },
+  {
+    "id": 41,
+    "name": "MarkInc.",
+    "location": "Columbus, OH",
+    "industry": "Technology",
+    "employeeCount": 3831,
+    "revenue": "$2067B"
+  },
+  {
+    "id": 42,
+    "name": "HospLLC",
+    "location": "San Diego, CA",
+    "industry": "Technology",
+    "employeeCount": 17392,
+    "revenue": "$155M"
+  },
+  {
+    "id": 43,
+    "name": "TechInnovations",
+    "location": "Houston, TX",
+    "industry": "Manufacturing",
+    "employeeCount": 7478,
+    "revenue": "$3522B"
+  },
+  {
+    "id": 44,
+    "name": "MarkGiant",
+    "location": "San Jose, CA",
+    "industry": "Consulting",
+    "employeeCount": 15395,
+    "revenue": "$3015M"
+  },
+  {
+    "id": 45,
+    "name": "RetailWave",
+    "location": "Miami, FL",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 8864,
+    "revenue": "$768M"
+  },
+  {
+    "id": 46,
+    "name": "AutoLearn",
+    "location": "Dallas, TX",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 6676,
+    "revenue": "$145M"
+  },
+  {
+    "id": 47,
+    "name": "EnterInnovations",
+    "location": "San Francisco, CA",
+    "industry": "Healthcare",
+    "employeeCount": 18044,
+    "revenue": "$1920B"
+  },
+  {
+    "id": 48,
+    "name": "AutoLLC",
+    "location": "San Antonio, TX",
+    "industry": "Real Estate",
+    "employeeCount": 2152,
+    "revenue": "$838B"
+  },
+  {
+    "id": 49,
+    "name": "EcomLLC",
+    "location": "Houston, TX",
+    "industry": "Hospitality",
+    "employeeCount": 11260,
+    "revenue": "$4722M"
+  },
+  {
+    "id": 50,
+    "name": "AutoLearn",
+    "location": "Dallas, TX",
+    "industry": "Construction",
+    "employeeCount": 174,
+    "revenue": "$3020B"
+  },
+  {
+    "id": 51,
+    "name": "HealthLLC",
+    "location": "San Jose, CA",
+    "industry": "Marketing",
+    "employeeCount": 15836,
+    "revenue": "$4720M"
+  },
+  {
+    "id": 52,
+    "name": "LegalLLC",
+    "location": "San Diego, CA",
+    "industry": "Automotive",
+    "employeeCount": 14244,
+    "revenue": "$4471M"
+  },
+  {
+    "id": 53,
+    "name": "LegalGiant",
+    "location": "Atlanta, GA",
+    "industry": "Automotive",
+    "employeeCount": 13311,
+    "revenue": "$468M"
+  },
+  {
+    "id": 54,
+    "name": "MediaLLC",
+    "location": "San Antonio, TX",
+    "industry": "Hospitality",
+    "employeeCount": 6536,
+    "revenue": "$4781B"
+  },
+  {
+    "id": 55,
+    "name": "InsurEnergy",
+    "location": "Portland, OR",
+    "industry": "Construction",
+    "employeeCount": 2923,
+    "revenue": "$749M"
+  },
+  {
+    "id": 56,
+    "name": "ManuInc.",
+    "location": "Chicago, IL",
+    "industry": "Food and Beverage",
+    "employeeCount": 10427,
+    "revenue": "$3988M"
+  },
+  {
+    "id": 57,
+    "name": "ConstEnergy",
+    "location": "San Antonio, TX",
+    "industry": "Food and Beverage",
+    "employeeCount": 852,
+    "revenue": "$3099B"
+  },
+  {
+    "id": 58,
+    "name": "ConstTech",
+    "location": "Columbus, OH",
+    "industry": "Retail",
+    "employeeCount": 2513,
+    "revenue": "$1546M"
+  },
+  {
+    "id": 59,
+    "name": "BioLLC",
+    "location": "San Antonio, TX",
+    "industry": "Aerospace",
+    "employeeCount": 6080,
+    "revenue": "$3241B"
+  },
+  {
+    "id": 60,
+    "name": "ConsulHub",
+    "location": "San Diego, CA",
+    "industry": "Consulting",
+    "employeeCount": 16292,
+    "revenue": "$4193B"
+  },
+  {
+    "id": 61,
+    "name": "TeleGiant",
+    "location": "Dallas, TX",
+    "industry": "Construction",
+    "employeeCount": 18761,
+    "revenue": "$917M"
+  },
+  {
+    "id": 62,
+    "name": "MediaInnovations",
+    "location": "Fort Worth, TX",
+    "industry": "Manufacturing",
+    "employeeCount": 5176,
+    "revenue": "$4711M"
+  },
+  {
+    "id": 63,
+    "name": "LegalHub",
+    "location": "San Diego, CA",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 2034,
+    "revenue": "$665B"
+  },
+  {
+    "id": 64,
+    "name": "RetailGiant",
+    "location": "Austin, TX",
+    "industry": "Insurance",
+    "employeeCount": 17715,
+    "revenue": "$185M"
+  },
+  {
+    "id": 65,
+    "name": "ConstGiant",
+    "location": "Columbus, OH",
+    "industry": "Food and Beverage",
+    "employeeCount": 14170,
+    "revenue": "$1298M"
+  },
+  {
+    "id": 66,
+    "name": "PharmaInnovations",
+    "location": "San Diego, CA",
+    "industry": "Finance",
+    "employeeCount": 13258,
+    "revenue": "$4215M"
+  },
+  {
+    "id": 67,
+    "name": "HealthInnovations",
+    "location": "San Jose, CA",
+    "industry": "Insurance",
+    "employeeCount": 6565,
+    "revenue": "$957B"
+  },
+  {
+    "id": 68,
+    "name": "ConstGiant",
+    "location": "San Jose, CA",
+    "industry": "Hospitality",
+    "employeeCount": 14793,
+    "revenue": "$4343B"
+  },
+  {
+    "id": 69,
+    "name": "ConstCorp",
+    "location": "Dallas, TX",
+    "industry": "Renewable Energy",
+    "employeeCount": 13155,
+    "revenue": "$2474M"
+  },
+  {
+    "id": 70,
+    "name": "SoftCorp",
+    "location": "Dallas, TX",
+    "industry": "Marketing",
+    "employeeCount": 2746,
+    "revenue": "$1016M"
+  },
+  {
+    "id": 71,
+    "name": "GreenInnovations",
+    "location": "San Jose, CA",
+    "industry": "Media",
+    "employeeCount": 9513,
+    "revenue": "$922B"
+  },
+  {
+    "id": 72,
+    "name": "InsurGiant",
+    "location": "San Diego, CA",
+    "industry": "Finance",
+    "employeeCount": 15963,
+    "revenue": "$2499M"
+  },
+  {
+    "id": 73,
+    "name": "MarkLLC",
+    "location": "Fort Worth, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 14616,
+    "revenue": "$1056B"
+  },
+  {
+    "id": 74,
+    "name": "FoodGiant",
+    "location": "Charlotte, NC",
+    "industry": "Telecommunications",
+    "employeeCount": 15318,
+    "revenue": "$1244M"
+  },
+  {
+    "id": 75,
+    "name": "FoodLearn",
+    "location": "Austin, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 1976,
+    "revenue": "$1803M"
+  },
+  {
+    "id": 76,
+    "name": "InsurInnovations",
+    "location": "San Jose, CA",
+    "industry": "Food and Beverage",
+    "employeeCount": 18184,
+    "revenue": "$807B"
+  },
+  {
+    "id": 77,
+    "name": "EnterInc.",
+    "location": "Austin, TX",
+    "industry": "Retail",
+    "employeeCount": 19490,
+    "revenue": "$3603B"
+  },
+  {
+    "id": 78,
+    "name": "PharmaLearn",
+    "location": "San Antonio, TX",
+    "industry": "Construction",
+    "employeeCount": 4733,
+    "revenue": "$2260B"
+  },
+  {
+    "id": 79,
+    "name": "FinanceTech",
+    "location": "San Diego, CA",
+    "industry": "Construction",
+    "employeeCount": 13493,
+    "revenue": "$2314B"
+  },
+  {
+    "id": 80,
+    "name": "PharmaTech",
+    "location": "San Diego, CA",
+    "industry": "Hospitality",
+    "employeeCount": 1886,
+    "revenue": "$4840B"
+  },
+  {
+    "id": 81,
+    "name": "MarkInc.",
+    "location": "Dallas, TX",
+    "industry": "Renewable Energy",
+    "employeeCount": 889,
+    "revenue": "$185M"
+  },
+  {
+    "id": 82,
+    "name": "GreenHub",
+    "location": "Dallas, TX",
+    "industry": "E-commerce",
+    "employeeCount": 11123,
+    "revenue": "$1755B"
+  },
+  {
+    "id": 83,
+    "name": "HospTech",
+    "location": "San Antonio, TX",
+    "industry": "Automotive",
+    "employeeCount": 6398,
+    "revenue": "$4946M"
+  },
+  {
+    "id": 84,
+    "name": "GreenTech",
+    "location": "Columbus, OH",
+    "industry": "Renewable Energy",
+    "employeeCount": 19083,
+    "revenue": "$1604B"
+  },
+  {
+    "id": 85,
+    "name": "SoftCorp",
+    "location": "Jacksonville, FL",
+    "industry": "Education",
+    "employeeCount": 8437,
+    "revenue": "$2283B"
+  },
+  {
+    "id": 86,
+    "name": "EcomTech",
+    "location": "Portland, OR",
+    "industry": "Technology",
+    "employeeCount": 8842,
+    "revenue": "$265M"
+  },
+  {
+    "id": 87,
+    "name": "EnterTech",
+    "location": "Atlanta, GA",
+    "industry": "Finance",
+    "employeeCount": 14708,
+    "revenue": "$3800B"
+  },
+  {
+    "id": 88,
+    "name": "PharmaLLC",
+    "location": "Columbus, OH",
+    "industry": "Healthcare",
+    "employeeCount": 10240,
+    "revenue": "$2707B"
+  },
+  {
+    "id": 89,
+    "name": "GreenEnergy",
+    "location": "San Diego, CA",
+    "industry": "Aerospace",
+    "employeeCount": 6737,
+    "revenue": "$3585B"
+  },
+  {
+    "id": 90,
+    "name": "TeleGiant",
+    "location": "Columbus, OH",
+    "industry": "Manufacturing",
+    "employeeCount": 7973,
+    "revenue": "$333B"
+  },
+  {
+    "id": 91,
+    "name": "LegalInc.",
+    "location": "Charlotte, NC",
+    "industry": "Insurance",
+    "employeeCount": 11488,
+    "revenue": "$290M"
+  },
+  {
+    "id": 92,
+    "name": "LogiTech",
+    "location": "Jacksonville, FL",
+    "industry": "Entertainment",
+    "employeeCount": 2908,
+    "revenue": "$4901B"
+  },
+  {
+    "id": 93,
+    "name": "PharmaGiant",
+    "location": "Fort Worth, TX",
+    "industry": "Education",
+    "employeeCount": 18394,
+    "revenue": "$4138M"
+  },
+  {
+    "id": 94,
+    "name": "EcomWave",
+    "location": "Fort Worth, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 3924,
+    "revenue": "$764M"
+  },
+  {
+    "id": 95,
+    "name": "MarkTech",
+    "location": "San Diego, CA",
+    "industry": "Real Estate",
+    "employeeCount": 6983,
+    "revenue": "$3579M"
+  },
+  {
+    "id": 96,
+    "name": "AutoEnergy",
+    "location": "Columbus, OH",
+    "industry": "Telecommunications",
+    "employeeCount": 18364,
+    "revenue": "$3674B"
+  },
+  {
+    "id": 97,
+    "name": "TeleWave",
+    "location": "Charlotte, NC",
+    "industry": "Entertainment",
+    "employeeCount": 8385,
+    "revenue": "$2053M"
+  },
+  {
+    "id": 98,
+    "name": "FinanceCorp",
+    "location": "Detroit, MI",
+    "industry": "Hospitality",
+    "employeeCount": 18553,
+    "revenue": "$1223M"
+  },
+  {
+    "id": 99,
+    "name": "RetailCorp",
+    "location": "Indianapolis, IN",
+    "industry": "Food and Beverage",
+    "employeeCount": 3976,
+    "revenue": "$2753M"
+  },
+  {
+    "id": 100,
+    "name": "TechGiant",
+    "location": "Fort Worth, TX",
+    "industry": "Manufacturing",
+    "employeeCount": 11278,
+    "revenue": "$1177M"
+  },
+  {
+    "id": 101,
+    "name": "LegalCorp",
+    "location": "San Jose, CA",
+    "industry": "Education",
+    "employeeCount": 13735,
+    "revenue": "$2576B"
+  },
+  {
+    "id": 102,
+    "name": "MarkWave",
+    "location": "San Diego, CA",
+    "industry": "Insurance",
+    "employeeCount": 6667,
+    "revenue": "$4449M"
+  },
+  {
+    "id": 103,
+    "name": "BioInnovations",
+    "location": "San Antonio, TX",
+    "industry": "Software",
+    "employeeCount": 14730,
+    "revenue": "$942B"
+  },
+  {
+    "id": 104,
+    "name": "HealthHub",
+    "location": "San Diego, CA",
+    "industry": "Consulting",
+    "employeeCount": 16699,
+    "revenue": "$4561M"
+  },
+  {
+    "id": 105,
+    "name": "PharmaInc.",
+    "location": "Austin, TX",
+    "industry": "Retail",
+    "employeeCount": 1537,
+    "revenue": "$2951M"
+  },
+  {
+    "id": 106,
+    "name": "BioWave",
+    "location": "Jacksonville, FL",
+    "industry": "Automotive",
+    "employeeCount": 18541,
+    "revenue": "$1480M"
+  },
+  {
+    "id": 107,
+    "name": "MarkEnergy",
+    "location": "San Francisco, CA",
+    "industry": "Food and Beverage",
+    "employeeCount": 5443,
+    "revenue": "$2487B"
+  },
+  {
+    "id": 108,
+    "name": "ConsulInc.",
+    "location": "Dallas, TX",
+    "industry": "Renewable Energy",
+    "employeeCount": 11243,
+    "revenue": "$860B"
+  },
+  {
+    "id": 109,
+    "name": "FinanceInnovations",
+    "location": "Miami, FL",
+    "industry": "Manufacturing",
+    "employeeCount": 12689,
+    "revenue": "$3389B"
+  },
+  {
+    "id": 110,
+    "name": "TeleInc.",
+    "location": "Austin, TX",
+    "industry": "Logistics",
+    "employeeCount": 5084,
+    "revenue": "$1983M"
+  },
+  {
+    "id": 111,
+    "name": "TeleWave",
+    "location": "San Antonio, TX",
+    "industry": "Software",
+    "employeeCount": 7623,
+    "revenue": "$2038M"
+  },
+  {
+    "id": 112,
+    "name": "BioLearn",
+    "location": "Atlanta, GA",
+    "industry": "Software",
+    "employeeCount": 19074,
+    "revenue": "$895B"
+  },
+  {
+    "id": 113,
+    "name": "HealthInnovations",
+    "location": "Denver, CO",
+    "industry": "Marketing",
+    "employeeCount": 13479,
+    "revenue": "$191M"
+  },
+  {
+    "id": 114,
+    "name": "AutoLearn",
+    "location": "San Antonio, TX",
+    "industry": "Real Estate",
+    "employeeCount": 12412,
+    "revenue": "$260M"
+  },
+  {
+    "id": 115,
+    "name": "HealthHub",
+    "location": "San Antonio, TX",
+    "industry": "Legal Services",
+    "employeeCount": 6351,
+    "revenue": "$1621M"
+  },
+  {
+    "id": 116,
+    "name": "EnterInc.",
+    "location": "Austin, TX",
+    "industry": "Automotive",
+    "employeeCount": 17133,
+    "revenue": "$1391M"
+  },
+  {
+    "id": 117,
+    "name": "FoodHub",
+    "location": "Dallas, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 5653,
+    "revenue": "$4269B"
+  },
+  {
+    "id": 118,
+    "name": "HealthTech",
+    "location": "Charlotte, NC",
+    "industry": "Construction",
+    "employeeCount": 19450,
+    "revenue": "$2626B"
+  },
+  {
+    "id": 119,
+    "name": "HealthTech",
+    "location": "San Jose, CA",
+    "industry": "Food and Beverage",
+    "employeeCount": 18784,
+    "revenue": "$3618M"
+  },
+  {
+    "id": 120,
+    "name": "FinanceWave",
+    "location": "San Jose, CA",
+    "industry": "Telecommunications",
+    "employeeCount": 19458,
+    "revenue": "$3650B"
+  },
+  {
+    "id": 121,
+    "name": "EnterLearn",
+    "location": "Columbus, OH",
+    "industry": "Aerospace",
+    "employeeCount": 3934,
+    "revenue": "$4639M"
+  },
+  {
+    "id": 122,
+    "name": "EcomHub",
+    "location": "San Antonio, TX",
+    "industry": "Legal Services",
+    "employeeCount": 9466,
+    "revenue": "$3695B"
+  },
+  {
+    "id": 123,
+    "name": "InsurGiant",
+    "location": "Boston, MA",
+    "industry": "Legal Services",
+    "employeeCount": 6528,
+    "revenue": "$3601M"
+  },
+  {
+    "id": 124,
+    "name": "InsurEnergy",
+    "location": "Jacksonville, FL",
+    "industry": "Hospitality",
+    "employeeCount": 7833,
+    "revenue": "$586B"
+  },
+  {
+    "id": 125,
+    "name": "LegalInnovations",
+    "location": "Columbus, OH",
+    "industry": "Legal Services",
+    "employeeCount": 16626,
+    "revenue": "$2996B"
+  },
+  {
+    "id": 126,
+    "name": "ConsulHub",
+    "location": "San Antonio, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 9020,
+    "revenue": "$3256B"
+  },
+  {
+    "id": 127,
+    "name": "LegalEnergy",
+    "location": "Austin, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 18478,
+    "revenue": "$357M"
+  },
+  {
+    "id": 128,
+    "name": "LogiLearn",
+    "location": "San Antonio, TX",
+    "industry": "Construction",
+    "employeeCount": 485,
+    "revenue": "$3226M"
+  },
+  {
+    "id": 129,
+    "name": "EcomLLC",
+    "location": "Portland, OR",
+    "industry": "Hospitality",
+    "employeeCount": 13594,
+    "revenue": "$1222B"
+  },
+  {
+    "id": 130,
+    "name": "TeleLLC",
+    "location": "Columbus, OH",
+    "industry": "Insurance",
+    "employeeCount": 18552,
+    "revenue": "$1569M"
+  },
+  {
+    "id": 131,
+    "name": "AutoInc.",
+    "location": "San Jose, CA",
+    "industry": "E-commerce",
+    "employeeCount": 18577,
+    "revenue": "$4396M"
+  },
+  {
+    "id": 132,
+    "name": "EnterInc.",
+    "location": "Columbus, OH",
+    "industry": "Healthcare",
+    "employeeCount": 4121,
+    "revenue": "$69B"
+  },
+  {
+    "id": 133,
+    "name": "SoftWave",
+    "location": "Philadelphia, PA",
+    "industry": "Insurance",
+    "employeeCount": 4593,
+    "revenue": "$3200M"
+  },
+  {
+    "id": 134,
+    "name": "RealHub",
+    "location": "San Jose, CA",
+    "industry": "Automotive",
+    "employeeCount": 17948,
+    "revenue": "$4048B"
+  },
+  {
+    "id": 135,
+    "name": "LegalInnovations",
+    "location": "Chicago, IL",
+    "industry": "Insurance",
+    "employeeCount": 1602,
+    "revenue": "$567M"
+  },
+  {
+    "id": 136,
+    "name": "TeleEnergy",
+    "location": "Dallas, TX",
+    "industry": "Finance",
+    "employeeCount": 18543,
+    "revenue": "$4739B"
+  },
+  {
+    "id": 137,
+    "name": "EcomCorp",
+    "location": "Austin, TX",
+    "industry": "Healthcare",
+    "employeeCount": 3731,
+    "revenue": "$1401B"
+  },
+  {
+    "id": 138,
+    "name": "LogiLearn",
+    "location": "Austin, TX",
+    "industry": "Construction",
+    "employeeCount": 6452,
+    "revenue": "$883M"
+  },
+  {
+    "id": 139,
+    "name": "EnterInnovations",
+    "location": "Fort Worth, TX",
+    "industry": "Retail",
+    "employeeCount": 5760,
+    "revenue": "$4573M"
+  },
+  {
+    "id": 140,
+    "name": "GreenTech",
+    "location": "Columbus, OH",
+    "industry": "Insurance",
+    "employeeCount": 15572,
+    "revenue": "$2061M"
+  },
+  {
+    "id": 141,
+    "name": "ManuWave",
+    "location": "San Jose, CA",
+    "industry": "E-commerce",
+    "employeeCount": 2560,
+    "revenue": "$1546B"
+  },
+  {
+    "id": 142,
+    "name": "TeleInc.",
+    "location": "Indianapolis, IN",
+    "industry": "Renewable Energy",
+    "employeeCount": 6535,
+    "revenue": "$62M"
+  },
+  {
+    "id": 143,
+    "name": "RealCorp",
+    "location": "Jacksonville, FL",
+    "industry": "Telecommunications",
+    "employeeCount": 1401,
+    "revenue": "$2103M"
+  },
+  {
+    "id": 144,
+    "name": "HealthEnergy",
+    "location": "San Jose, CA",
+    "industry": "Healthcare",
+    "employeeCount": 474,
+    "revenue": "$4392M"
+  },
+  {
+    "id": 145,
+    "name": "HealthLearn",
+    "location": "Atlanta, GA",
+    "industry": "Consulting",
+    "employeeCount": 2228,
+    "revenue": "$794M"
+  },
+  {
+    "id": 146,
+    "name": "SoftEnergy",
+    "location": "San Antonio, TX",
+    "industry": "E-commerce",
+    "employeeCount": 1703,
+    "revenue": "$928M"
+  },
+  {
+    "id": 147,
+    "name": "HealthGiant",
+    "location": "Austin, TX",
+    "industry": "Renewable Energy",
+    "employeeCount": 4834,
+    "revenue": "$4460M"
+  },
+  {
+    "id": 148,
+    "name": "LegalInc.",
+    "location": "San Antonio, TX",
+    "industry": "Real Estate",
+    "employeeCount": 9166,
+    "revenue": "$1813M"
+  },
+  {
+    "id": 149,
+    "name": "AutoLLC",
+    "location": "Dallas, TX",
+    "industry": "Logistics",
+    "employeeCount": 14266,
+    "revenue": "$3150M"
+  },
+  {
+    "id": 150,
+    "name": "RetailLearn",
+    "location": "Austin, TX",
+    "industry": "Legal Services",
+    "employeeCount": 12024,
+    "revenue": "$426M"
+  },
+  {
+    "id": 151,
+    "name": "EduHub",
+    "location": "Charlotte, NC",
+    "industry": "Telecommunications",
+    "employeeCount": 15422,
+    "revenue": "$4732M"
+  },
+  {
+    "id": 152,
+    "name": "SoftLearn",
+    "location": "Columbus, OH",
+    "industry": "Construction",
+    "employeeCount": 4309,
+    "revenue": "$2440B"
+  },
+  {
+    "id": 153,
+    "name": "RealGiant",
+    "location": "Dallas, TX",
+    "industry": "Real Estate",
+    "employeeCount": 4224,
+    "revenue": "$3372M"
+  },
+  {
+    "id": 154,
+    "name": "RetailHub",
+    "location": "Austin, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 5304,
+    "revenue": "$1202B"
+  },
+  {
+    "id": 155,
+    "name": "MediaCorp",
+    "location": "Fort Worth, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 1976,
+    "revenue": "$1877B"
+  },
+  {
+    "id": 156,
+    "name": "TechInnovations",
+    "location": "San Diego, CA",
+    "industry": "Finance",
+    "employeeCount": 2841,
+    "revenue": "$2491B"
+  },
+  {
+    "id": 157,
+    "name": "MediaInc.",
+    "location": "San Jose, CA",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 19199,
+    "revenue": "$4091M"
+  },
+  {
+    "id": 158,
+    "name": "AutoInc.",
+    "location": "Charlotte, NC",
+    "industry": "E-commerce",
+    "employeeCount": 13758,
+    "revenue": "$1767M"
+  },
+  {
+    "id": 159,
+    "name": "HospLearn",
+    "location": "San Antonio, TX",
+    "industry": "Healthcare",
+    "employeeCount": 8977,
+    "revenue": "$2289B"
+  },
+  {
+    "id": 160,
+    "name": "FinanceLLC",
+    "location": "Austin, TX",
+    "industry": "Hospitality",
+    "employeeCount": 2318,
+    "revenue": "$1224B"
+  },
+  {
+    "id": 161,
+    "name": "FoodLLC",
+    "location": "Denver, CO",
+    "industry": "Logistics",
+    "employeeCount": 12340,
+    "revenue": "$1440B"
+  },
+  {
+    "id": 162,
+    "name": "BioWave",
+    "location": "Charlotte, NC",
+    "industry": "Education",
+    "employeeCount": 3130,
+    "revenue": "$1772M"
+  },
+  {
+    "id": 163,
+    "name": "EduLLC",
+    "location": "San Francisco, CA",
+    "industry": "Healthcare",
+    "employeeCount": 18031,
+    "revenue": "$107B"
+  },
+  {
+    "id": 164,
+    "name": "AutoInnovations",
+    "location": "Austin, TX",
+    "industry": "Finance",
+    "employeeCount": 18554,
+    "revenue": "$1283M"
+  },
+  {
+    "id": 165,
+    "name": "AeroLLC",
+    "location": "Fort Worth, TX",
+    "industry": "Entertainment",
+    "employeeCount": 4570,
+    "revenue": "$3374B"
+  },
+  {
+    "id": 166,
+    "name": "TechGiant",
+    "location": "Fort Worth, TX",
+    "industry": "Entertainment",
+    "employeeCount": 9874,
+    "revenue": "$1703M"
+  },
+  {
+    "id": 167,
+    "name": "GreenHub",
+    "location": "Austin, TX",
+    "industry": "Automotive",
+    "employeeCount": 6186,
+    "revenue": "$639M"
+  },
+  {
+    "id": 168,
+    "name": "ConsulHub",
+    "location": "Chicago, IL",
+    "industry": "Biotechnology",
+    "employeeCount": 16767,
+    "revenue": "$1319B"
+  },
+  {
+    "id": 169,
+    "name": "BioLLC",
+    "location": "Fort Worth, TX",
+    "industry": "Technology",
+    "employeeCount": 14796,
+    "revenue": "$3449B"
+  },
+  {
+    "id": 170,
+    "name": "RetailCorp",
+    "location": "Charlotte, NC",
+    "industry": "Marketing",
+    "employeeCount": 9285,
+    "revenue": "$1070B"
+  },
+  {
+    "id": 171,
+    "name": "MediaGiant",
+    "location": "Boston, MA",
+    "industry": "Education",
+    "employeeCount": 15905,
+    "revenue": "$1242M"
+  },
+  {
+    "id": 172,
+    "name": "GreenHub",
+    "location": "San Jose, CA",
+    "industry": "Insurance",
+    "employeeCount": 6229,
+    "revenue": "$1256B"
+  },
+  {
+    "id": 173,
+    "name": "ManuLearn",
+    "location": "Charlotte, NC",
+    "industry": "E-commerce",
+    "employeeCount": 6494,
+    "revenue": "$2500B"
+  },
+  {
+    "id": 174,
+    "name": "MarkCorp",
+    "location": "Denver, CO",
+    "industry": "Food and Beverage",
+    "employeeCount": 10485,
+    "revenue": "$3196B"
+  },
+  {
+    "id": 175,
+    "name": "ConstLLC",
+    "location": "Austin, TX",
+    "industry": "Real Estate",
+    "employeeCount": 15903,
+    "revenue": "$1006B"
+  },
+  {
+    "id": 176,
+    "name": "LogiWave",
+    "location": "Austin, TX",
+    "industry": "Telecommunications",
+    "employeeCount": 10306,
+    "revenue": "$2584B"
+  },
+  {
+    "id": 177,
+    "name": "TeleInnovations",
+    "location": "Charlotte, NC",
+    "industry": "Food and Beverage",
+    "employeeCount": 19320,
+    "revenue": "$209B"
+  },
+  {
+    "id": 178,
+    "name": "ConstLLC",
+    "location": "San Diego, CA",
+    "industry": "Marketing",
+    "employeeCount": 16567,
+    "revenue": "$1400M"
+  },
+  {
+    "id": 179,
+    "name": "LegalLearn",
+    "location": "Columbus, OH",
+    "industry": "Education",
+    "employeeCount": 275,
+    "revenue": "$687M"
+  },
+  {
+    "id": 180,
+    "name": "LogiLLC",
+    "location": "San Antonio, TX",
+    "industry": "Finance",
+    "employeeCount": 9948,
+    "revenue": "$3299B"
+  },
+  {
+    "id": 181,
+    "name": "PharmaHub",
+    "location": "Fort Worth, TX",
+    "industry": "Media",
+    "employeeCount": 12359,
+    "revenue": "$4182M"
+  },
+  {
+    "id": 182,
+    "name": "FoodWave",
+    "location": "Seattle, WA",
+    "industry": "Telecommunications",
+    "employeeCount": 16649,
+    "revenue": "$420B"
+  },
+  {
+    "id": 183,
+    "name": "EnterCorp",
+    "location": "Charlotte, NC",
+    "industry": "Finance",
+    "employeeCount": 5267,
+    "revenue": "$1930B"
+  },
+  {
+    "id": 184,
+    "name": "HospGiant",
+    "location": "Dallas, TX",
+    "industry": "Marketing",
+    "employeeCount": 16136,
+    "revenue": "$2991M"
+  },
+  {
+    "id": 185,
+    "name": "RealGiant",
+    "location": "Indianapolis, IN",
+    "industry": "Biotechnology",
+    "employeeCount": 12767,
+    "revenue": "$1718B"
+  },
+  {
+    "id": 186,
+    "name": "AutoLLC",
+    "location": "Charlotte, NC",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 17560,
+    "revenue": "$710M"
+  },
+  {
+    "id": 187,
+    "name": "SoftInc.",
+    "location": "Los Angeles, CA",
+    "industry": "Software",
+    "employeeCount": 15849,
+    "revenue": "$1079B"
+  },
+  {
+    "id": 188,
+    "name": "HealthInnovations",
+    "location": "San Francisco, CA",
+    "industry": "Logistics",
+    "employeeCount": 2616,
+    "revenue": "$3543M"
+  },
+  {
+    "id": 189,
+    "name": "RealInc.",
+    "location": "Columbus, OH",
+    "industry": "Renewable Energy",
+    "employeeCount": 5537,
+    "revenue": "$4750M"
+  },
+  {
+    "id": 190,
+    "name": "MarkEnergy",
+    "location": "Fort Worth, TX",
+    "industry": "Retail",
+    "employeeCount": 18637,
+    "revenue": "$4313M"
+  },
+  {
+    "id": 191,
+    "name": "FoodLLC",
+    "location": "Charlotte, NC",
+    "industry": "Consulting",
+    "employeeCount": 5043,
+    "revenue": "$2157B"
+  },
+  {
+    "id": 192,
+    "name": "LogiCorp",
+    "location": "Indianapolis, IN",
+    "industry": "Healthcare",
+    "employeeCount": 14439,
+    "revenue": "$1027M"
+  },
+  {
+    "id": 193,
+    "name": "LogiLLC",
+    "location": "Austin, TX",
+    "industry": "Automotive",
+    "employeeCount": 17313,
+    "revenue": "$2390M"
+  },
+  {
+    "id": 194,
+    "name": "ConstLLC",
+    "location": "Austin, TX",
+    "industry": "Aerospace",
+    "employeeCount": 7738,
+    "revenue": "$521B"
+  },
+  {
+    "id": 195,
+    "name": "LegalGiant",
+    "location": "Austin, TX",
+    "industry": "Manufacturing",
+    "employeeCount": 1877,
+    "revenue": "$1180M"
+  },
+  {
+    "id": 196,
+    "name": "BioTech",
+    "location": "San Jose, CA",
+    "industry": "Hospitality",
+    "employeeCount": 182,
+    "revenue": "$160B"
+  },
+  {
+    "id": 197,
+    "name": "MarkLLC",
+    "location": "Charlotte, NC",
+    "industry": "Telecommunications",
+    "employeeCount": 6855,
+    "revenue": "$1833M"
+  },
+  {
+    "id": 198,
+    "name": "RealLearn",
+    "location": "Austin, TX",
+    "industry": "Biotechnology",
+    "employeeCount": 18804,
+    "revenue": "$1977B"
+  },
+  {
+    "id": 199,
+    "name": "RealInnovations",
+    "location": "Jacksonville, FL",
+    "industry": "Automotive",
+    "employeeCount": 5023,
+    "revenue": "$4758M"
+  },
+  {
+    "id": 200,
+    "name": "RealHub",
+    "location": "San Jose, CA",
+    "industry": "Pharmaceuticals",
+    "employeeCount": 7649,
+    "revenue": "$4610B"
+  }
+]
